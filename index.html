@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Tedi Shop — одежда и обувь</title>
+  <meta name="description" content="Tedi Shop — современная одежда, обувь и аксессуары.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement">Tedi Shop — стиль начинается здесь</div>
+  <header class="header">
+    <a class="logo" href="#"><span>TEDI</span> SHOP</a>
+    <nav class="nav" id="nav">
+      <a href="#catalog">Каталог</a><a href="#news">Новости</a><a href="#about">О нас</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="accountBtn" aria-label="Аккаунт">♙ <span class="desktop-label">Аккаунт</span></button>
+      <button class="icon-btn cart-trigger" id="cartBtn" aria-label="Корзина">▢ <span class="desktop-label">Корзина</span><b id="cartCount">0</b></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW SEASON / 2026</p>
+        <h1>ТВОЙ СТИЛЬ.<br><em>ТВОИ ПРАВИЛА.</em></h1>
+        <p class="hero-sub">Подборка одежды и обуви, которая говорит за тебя.</p>
+        <a class="button button-light" href="#catalog">Смотреть каталог <span>↗</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit"></div>
+        <div class="hero-word">TEDI<br>SHOP</div>
+        <div class="hero-tag">EST. 2026<br>WEAR YOUR WAY</div>
+      </div>
+      <div class="hero-bottom"><span>01 — 04</span><span>CURATED STREETWEAR</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="category-strip" id="catalog">
+      <div class="section-heading">
+        <div><p class="eyebrow">НАШ ВЫБОР</p><h2>Найди свой <em>образ</em></h2></div>
+        <p class="muted">Вещи на каждый день<br>и для особых моментов.</p>
+      </div>
+      <div class="categories" id="categories">
+        <button class="category active" data-category="Все"><span>✳</span>Все товары</button>
+        <button class="category" data-category="Обувь"><span>↗</span>Обувь</button>
+        <button class="category" data-category="Штаны"><span>↗</span>Штаны</button>
+        <button class="category" data-category="Куртки"><span>↗</span>Куртки</button>
+        <button class="category" data-category="Худи"><span>↗</span>Худи</button>
+        <button class="category" data-category="Футболки"><span>↗</span>Футболки</button>
+        <button class="category" data-category="Аксессуары"><span>↗</span>Аксессуары</button>
+      </div>
+      <div class="catalog-toolbar"><span id="catalogTitle">ВСЕ ТОВАРЫ</span><span id="productCount"></span></div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="feature-banner" id="about">
+      <div><p class="eyebrow">TEDI SHOP / PHILOSOPHY</p><h2>МЕНЬШЕ ШУМА.<br><em>БОЛЬШЕ СТИЛЯ.</em></h2></div>
+      <p>Мы собираем вещи, которые легко сочетать, приятно носить и хочется выбирать снова. Найди то, что подходит именно тебе.</p>
+    </section>
+
+    <section class="news-section" id="news">
+      <div class="section-heading"><div><p class="eyebrow">ОСТАВАЙСЯ В КУРСЕ</p><h2>Новости <em>магазина</em></h2></div><span class="muted">ОБНОВЛЕНИЯ TEDI SHOP</span></div>
+      <div class="news-grid">
+        <article class="news-card"><div class="news-number">01 / UPDATE</div><h3>Новая коллекция уже скоро</h3><p>Следи за обновлениями каталога — скоро добавим новые позиции.</p><span>TEDI TEAM · 04.12.2026</span></article>
+        <article class="news-card"><div class="news-number">02 / SERVICE</div><h3>Удобное оформление заказа</h3><p>Добавляй понравившиеся товары в корзину и отправляй заказ за пару минут.</p><span>TEDI TEAM · 04.12.2026</span></article>
+        <article class="news-card"><div class="news-number">03 / COMMUNITY</div><h3>Будь на своей волне</h3><p>Создай аккаунт, чтобы видеть свои данные и историю заказов.</p><span>TEDI TEAM · 04.12.2026</span></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#"><span>TEDI</span> SHOP</a><p>© 2026 TEDI SHOP. ALL RIGHTS RESERVED.</p><a href="mailto:hello@tedishop.example">СВЯЗАТЬСЯ С НАМИ ↗</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head"><div><p class="eyebrow">ВАШ ВЫБОР</p><h2>Корзина <span id="drawerCount">(0)</span></h2></div><button class="close-btn" data-close>×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="total-line"><span>Итого</span><strong id="cartTotal">0 ₴</strong></div><button class="button button-light full" id="checkoutBtn">Оформить заказ <span>↗</span></button><p class="tiny muted">Стоимость доставки уточняется при подтверждении заказа.</p></div>
+  </aside>
+
+  <section class="modal" id="accountModal">
+    <button class="close-btn modal-close" data-close>×</button>
+    <p class="eyebrow">TEDI SHOP ACCOUNT</p><h2 id="authTitle">Твой аккаунт</h2>
+    <div id="authForms">
+      <div class="auth-tabs"><button class="active" data-auth="login">Вход</button><button data-auth="register">Регистрация</button></div>
+      <form id="authForm">
+        <label id="nameLabel" class="hidden">Имя<input name="name" autocomplete="name" placeholder="Как к тебе обращаться"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="name@example.com"></label>
+        <label>Пароль<input name="password" type="password" required minlength="8" autocomplete="current-password" placeholder="Минимум 8 символов"></label>
+        <button class="button button-light full" type="submit" id="authSubmit">Войти</button>
+      </form>
+      <p class="form-message" id="authMessage"></p>
+    </div>
+    <div id="accountInfo" class="hidden"></div>
+  </section>
+
+  <section class="modal checkout-modal" id="checkoutModal">
+    <button class="close-btn modal-close" data-close>×</button>
+    <p class="eyebrow">ПОСЛЕДНИЙ ШАГ</p><h2>Оформление <em>заказа</em></h2>
+    <form id="checkoutForm">
+      <label>ФИО<input name="fullName" required autocomplete="name" placeholder="Иван Иванов"></label>
+      <div class="form-two"><label>Телефон<input name="phone" required type="tel" autocomplete="tel" placeholder="+380..."></label><label>Email<input name="email" required type="email" autocomplete="email" placeholder="name@example.com"></label></div>
+      <label>Город и адрес доставки<input name="address" required autocomplete="street-address" placeholder="Город, отделение / адрес"></label>
+      <label>Способ оплаты<select name="payment" required><option value="При получении">Оплата при получении</option><option value="Перевод на карту">Перевод на карту (после подтверждения)</option></select></label>
+      <div class="checkout-summary"><span>К оплате</span><strong id="checkoutTotal">0 ₴</strong></div>
+      <button class="button button-light full" type="submit">Подтвердить заказ <span>↗</span></button>
+      <p class="tiny muted">Онлайн-списание пока не подключено. Оплата согласовывается с продавцом.</p>
+    </form>
+    <p class="form-message" id="checkoutMessage"></p>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
